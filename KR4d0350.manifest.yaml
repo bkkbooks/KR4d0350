@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4d0350/v1
 canonical_location: https://kanripo.org/bkk/KR4d0350/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 靈巖集
   date: '2015-08-25 00:05:31.720244'
@@ -20,25 +20,25 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4d0350_000.yaml, hash: 'sha256:5a2ee068b0b93c43550e014357b42b6532e9da87d9648c1a7d98dc3cb5d31d8d'}
-  - {seq: 1, filename: KR4d0350_001.yaml, hash: 'sha256:3aed148ddf51c6de5477d8f84b48dad9b5364bf3ce687c031533be4d1334d526'}
-  - {seq: 2, filename: KR4d0350_002.yaml, hash: 'sha256:ec48b67277a6d90d165153b475458a2e12e53b3da9838bdf628872d31a008d34'}
-  - {seq: 3, filename: KR4d0350_003.yaml, hash: 'sha256:4ad5f220732dec272d0a233e2b1ba0b4cbb9ecc9019cf69b9eb321843f29681a'}
-  - {seq: 4, filename: KR4d0350_004.yaml, hash: 'sha256:1207346ff2985aa1d5d6bba98d9c359485af0cc91b96bf0f8d285d4bf68e7f4a'}
-  - {seq: 5, filename: KR4d0350_005.yaml, hash: 'sha256:1d6b8c9c5ebd0eabca534cdf6bd8dfe05dd5dd263c486df0095103b20f4bbc2b'}
-  - {seq: 6, filename: KR4d0350_006.yaml, hash: 'sha256:248e694ea35d5f89d7f169f4b295bb3c26182255996c6a6b0030692864ef70d8'}
-  - {seq: 7, filename: KR4d0350_007.yaml, hash: 'sha256:8530048baeb56b851e565d1c6aac5a3e2ae883df5d69b4355e115242ba513d5a'}
-  - {seq: 8, filename: KR4d0350_008.yaml, hash: 'sha256:725cc49fc443007a60474a07659ea3cf9fc0b5fb7a10c752eaee0c9d55d0e571'}
+  - {seq: 0, filename: KR4d0350_000.yaml, hash: 'sha256:07b7d83dd67142242c361938016d565b47ebc384470fab6fbb8505f0d43095a6'}
+  - {seq: 1, filename: KR4d0350_001.yaml, hash: 'sha256:ac331c39d97c982abd324d3589b48679d59630193dea092293eb62c6304a3968'}
+  - {seq: 2, filename: KR4d0350_002.yaml, hash: 'sha256:da40a0731b16b3f3aa0813b6f8bf1d48f7f8167ebd842e59766bf34bf871d099'}
+  - {seq: 3, filename: KR4d0350_003.yaml, hash: 'sha256:c69d1343eab909dfdfe88846b261dda11191525b2ff8a60beca0b5a9aa4f5096'}
+  - {seq: 4, filename: KR4d0350_004.yaml, hash: 'sha256:b562f93f1c9b31ca55501ca8ebafdadd0068d0342e90a49bc9351afd32ee5528'}
+  - {seq: 5, filename: KR4d0350_005.yaml, hash: 'sha256:20d47c2ec858564a9e7739e274b13e9ef75d40cf8d352b422156ca89e0f4e367'}
+  - {seq: 6, filename: KR4d0350_006.yaml, hash: 'sha256:154a2a7d25731482b2ccf8208317db7d2722179f1348051c1946cacd08737383'}
+  - {seq: 7, filename: KR4d0350_007.yaml, hash: 'sha256:9fa6286bcc879c7baa91f921a05b7804ebd1344e7b0176f499c7e54829fc3254'}
+  - {seq: 8, filename: KR4d0350_008.yaml, hash: 'sha256:bd3de0f62ed7866a4f63a5fa606be687fa25c0516b0cd87d71c76ae235bd80f1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0350_000.markers.yaml, hash: 'sha256:743820e73c26d59b2a405f3ecd2b83d38a94945b4f9ea1f2b87d49142a97c308'}
-  - {seq: 1, role: markers, filename: assets/KR4d0350_001.markers.yaml, hash: 'sha256:ffb42e5b9bc7f8549fc1baea4338843a132b8d7d5ce68715832db5df7cf9badd'}
-  - {seq: 2, role: markers, filename: assets/KR4d0350_002.markers.yaml, hash: 'sha256:b201c3fd28edd2e0097c2f6bbca8da31cf6605f6490fb11dec6db438be96c7f4'}
-  - {seq: 3, role: markers, filename: assets/KR4d0350_003.markers.yaml, hash: 'sha256:3e051e9805205e861b081e18843cbcb8e4bd9dab04879170f469d1b348854132'}
-  - {seq: 4, role: markers, filename: assets/KR4d0350_004.markers.yaml, hash: 'sha256:417f831bbdda57a80a3f2463645be0b89ad08fad591dc31f18d95fb4fb67f4b1'}
-  - {seq: 5, role: markers, filename: assets/KR4d0350_005.markers.yaml, hash: 'sha256:db18dfa2c5e731c3804f831664b09685f4b5358a2ce87ffa49b7279e3bfc98bc'}
-  - {seq: 6, role: markers, filename: assets/KR4d0350_006.markers.yaml, hash: 'sha256:53e311e9128c9566924068780bafec2c478cb4599a249f15b77f1ad41e90ddbe'}
-  - {seq: 7, role: markers, filename: assets/KR4d0350_007.markers.yaml, hash: 'sha256:0dae12410a7c2483b9374bd41966759db322c7e1c4d9088bc8f3102bd4d21291'}
-  - {seq: 8, role: markers, filename: assets/KR4d0350_008.markers.yaml, hash: 'sha256:695d2f182a02d954a6fdfb524be8ce79b18e85278f6e5f6a7c64f2c99112f596'}
+  - {seq: 0, role: markers, filename: assets/KR4d0350_000.markers.yaml, hash: 'sha256:340cbdcd4c8ac0105ef9c1ff798e2912679a7904bfca74efec05846f4e4cf486'}
+  - {seq: 1, role: markers, filename: assets/KR4d0350_001.markers.yaml, hash: 'sha256:65901dd76a8dc803adc7b7f6321ad2f7fc7089ac5f43b3475e4e19b692d318de'}
+  - {seq: 2, role: markers, filename: assets/KR4d0350_002.markers.yaml, hash: 'sha256:6b7b81fb99b9502c5145dae8976fbc5a64d63f3f7660f80cdc2ea933654934da'}
+  - {seq: 3, role: markers, filename: assets/KR4d0350_003.markers.yaml, hash: 'sha256:eb8f8c66faf60116d9dd9b87f227de005bc1ecc17a1ed0772aa7fdcd33ae6cf0'}
+  - {seq: 4, role: markers, filename: assets/KR4d0350_004.markers.yaml, hash: 'sha256:ea3e1b5c24907a867a30061e16e07f9d8f6665769bd20c8c29dc5fd666572931'}
+  - {seq: 5, role: markers, filename: assets/KR4d0350_005.markers.yaml, hash: 'sha256:4880bfaa93eedb1335598f1e66addcff897ceda8f676bee5547b3793e6d85a68'}
+  - {seq: 6, role: markers, filename: assets/KR4d0350_006.markers.yaml, hash: 'sha256:bdc733e470270b96e914a658939190b099271d0c4fde686d08ad974b314c35f0'}
+  - {seq: 7, role: markers, filename: assets/KR4d0350_007.markers.yaml, hash: 'sha256:d831bdfe94fbfb9987deb067a86ab7235fee888bdeed63d11a809b1867229dd3'}
+  - {seq: 8, role: markers, filename: assets/KR4d0350_008.markers.yaml, hash: 'sha256:00460dc30f7abdc7cb5942f46b9a092e08a93b3f3f6ee3fb29cde91eece2e638'}
 table_of_contents:
 - ref:
     seq: 0
@@ -150,4 +150,7 @@ table_of_contents:
   label: 卷八
   type: section
   level: 1
-hash: sha256:dfed812a64e17da6dd699e21763d27d8eab62b1abd1707d7c890f05b5484db58
+hash: sha256:cf63486a7ea33d5690e78e861bcca545217c7e09b2a60444f7c5f4ac9e197b4f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
