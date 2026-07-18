@@ -100,6 +100,7 @@ markers:
   - {type: line-break, offset: 268, content: '', id: KR4d0350_WYG_006-2a01}
   - {type: substitution, offset: 268, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 269, content: (, id: KR4d0350_krp_006-bkkpn1}
+  - {type: voice, offset: 269, length: 16, name: note, id: n1}
   - {type: substitution, offset: 270, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 277, content: /, id: KR4d0350_krp_006-bkkpn2}
   - {type: punctuation, offset: 285, content: ), id: KR4d0350_krp_006-bkkpn3}
@@ -376,6 +377,7 @@ markers:
   - {type: substitution, offset: 1268, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
   - {type: punctuation, offset: 1269, content: (, id: KR4d0350_krp_006-bkkpn4}
   - {type: substitution, offset: 1269, original: 箴, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20164}}
+  - {type: voice, offset: 1269, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 1273, content: /, id: KR4d0350_krp_006-bkkpn5}
   - {type: punctuation, offset: 1273, content: ), id: KR4d0350_krp_006-bkkpn6}
   - {type: 'kr:newline', offset: 1273, content: '
@@ -1912,4 +1914,4 @@ markers:
 
       ', id: KR4d0350_krp_006-bkkkrnewl411}
   back: []
-hash: sha256:bdc733e470270b96e914a658939190b099271d0c4fde686d08ad974b314c35f0
+hash: sha256:b02231defdf8e885bde24d4618ddbc88d2230205de6cc0e73ea9d7e5daec3863
